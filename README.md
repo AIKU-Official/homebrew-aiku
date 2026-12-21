@@ -1,9 +1,12 @@
 # AIKU Homebrew tap
 
 ```sh
-brew install aiku-official/tap/aiku
+brew tap aiku-official/aiku   # once
+brew install aiku
 aiku login
 ```
+
+Or in one line: `brew install aiku-official/aiku/aiku`.
 
 `aiku login` opens aiku.kr/cli, where you approve the terminal with your AIKU account. `brew upgrade aiku` picks up new releases.
 
