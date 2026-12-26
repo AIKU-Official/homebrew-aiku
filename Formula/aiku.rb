@@ -4,29 +4,29 @@
 class Aiku < Formula
   desc "AIKU CLI: sign in with aiku.kr and run AIKU's operations"
   homepage "https://github.com/AIKU-Official/aiku-cli"
-  version "0.1.7"
+  version "0.1.8"
 
   base = "https://github.com/AIKU-Official/aiku-cli/releases/download/v#{version}/aiku-v#{version}"
 
   on_macos do
     on_arm do
       url "#{base}-aarch64-apple-darwin.tar.gz"
-      sha256 "e06c1b509a9e853e090159b41a40ed901bfdf119001ddc3769b655e69a1bba19"
+      sha256 "a57cc206d612f1d7a87a7fa994a7e0db7547f5cf51bb53f865f7c32f5566ae03"
     end
     on_intel do
       url "#{base}-x86_64-apple-darwin.tar.gz"
-      sha256 "fa1d8ef839f810767695c816acac49685497be045941be958de9196238da464e"
+      sha256 "2c0b439c817ae4e22d11d27fc32c3704b685e4c21bde051ead7151c11be07fcd"
     end
   end
 
   on_linux do
     on_arm do
       url "#{base}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "fae14fd947fd0b401e1ac1cc303b4d9974e5bc8a956126bb00c0f5f85781a496"
+      sha256 "9c646f6bcbb101c005deaa2d5c83c9782a251bc5624a0acc190b3f3c08e033aa"
     end
     on_intel do
       url "#{base}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "419ced5763e51b5957395522654584e469283870f3495e5ae83e772907e3bbdb"
+      sha256 "0132610cd4347df96070a8f4171bba8a0de9097a49a7d36c48b7a62874e58cd8"
     end
   end
 
